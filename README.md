@@ -42,17 +42,11 @@ CRM · calls · email ──▶ ETL / data pipeline ──▶ risk scoring · de
 
 TypeScript · Vite · Tailwind CSS · shadcn/ui-style components · Vitest · ESLint
 
-## Getting started
+## About this repository
 
-```bash
-git clone https://github.com/ishitarawatt/AgnaSIght.git
-cd AgnaSIght
-npm install
-npm run dev        # start the dev server
-npm run test       # run unit tests (Vitest)
-```
+This repository holds the project setup: build, lint, test and styling configuration. The application code is in a private repository, so the app does not run from here. Use the [live site](https://agnasight.com) to see it working.
 
-Copy your environment values into a local `.env` file. Never commit real keys.
+`.env.example` lists the environment values the app expects. Never commit a real `.env` file.
 
 ## Roadmap
 
